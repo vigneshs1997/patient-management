@@ -1,0 +1,13 @@
+### Create a new patient entity
+POST http://localhost:8087/api/patients
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name": "Vignesh senthilkumar with new kafka testing consumer",
+  "email": "kafka_test_consumer@gmail.com",
+  "address": "No.95, L N Puram, Aranthangi",
+  "dateOfBirth": "1997-10-13",
+  "registeredDate": "2024-11-28"
+}
+###

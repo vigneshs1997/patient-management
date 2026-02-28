@@ -1,0 +1,11 @@
+### Update the existing patient entity
+PUT http://localhost:8082/patients/ddad143a-b715-45e1-a115-5a3b8fe476a1
+Content-Type: application/json
+
+{
+  "name": "Vignesh",
+  "email": "vigneshsenthilkumar@gmail.com",
+  "address": "No.95, L N Puram, Aranthangi",
+  "dateOfBirth": "1997-10-13"
+}
+###

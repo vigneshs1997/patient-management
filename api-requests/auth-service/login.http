@@ -1,0 +1,10 @@
+### Login Request to retrieve a token via api-gateway
+POST http://localhost:8087/auth/login
+Content-Type: application/json
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+> {% client.global.set("token", response.body.token) %}
